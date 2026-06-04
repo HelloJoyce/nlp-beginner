@@ -1,0 +1,54 @@
+# ----- Secrets & credentials -----
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+kaggle.json
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ----- Virtual environments -----
+venv/
+.venv/
+env/
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+
+# ----- Model artifacts & data (large files) -----
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.bin
+*.safetensors
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Datasets downloaded at runtime
+data/
+datasets/
+
+# ----- IDE / editor -----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ----- OS -----
+*.log
+*.tmp
